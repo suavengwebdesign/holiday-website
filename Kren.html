@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kren's Holiday Experience</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <script>
+window.addEventListener("load", function() {
+    const audio = document.getElementById("bg-music");
+    audio.play().catch(() => {
+        console.log("Autoplay blocked. User interaction required.");
+    });
+});
+</script>
+
+<audio id="bg-music" autoplay loop>
+    <source src="Justin Bieber - Mistletoe.mp3" type="audio/mpeg">
+</audio>
+
+    <nav>
+        <a href="index.html" class="nav-btn">⬅ Back to Home</a>
+    </nav>
+
+     <section class="collage-section">
+    <h2>📸 Holiday Memories</h2>
+    <div class="collage">
+        <img src="images/Kren (1).jpg" alt="Photo 1">
+        <img src="images/Kren (2).jpg" alt="Photo 2">
+        <img src="images/Kren (3).jpg" alt="Photo 3">
+        <img src="images/Kren (4).jpg" alt="Photo 4">
+        <img src="images/Kren (5).jpg" alt="Photo 5">
+        <img src="images/Kren (6).jpg" alt="Photo 6">
+
+    
+    </div>
+</section>
+
+
+        <p>
+            Our sem break started on December 18, 2025. On the last day before the break, I went home feeling tired but happy because vacation had finally started. During my sem break, my days were simple but enjoyable. I spent a lot of time watching series and movies that I had not seen before or rewatching my favorites. I also helped with household chores like cleaning and organizing. I spent time helping my parents in our small store too, selling goods and arranging items. After that, my routine was usually eating, sleeping, using my cellphone, and helping again in the store. It may sound simple, but I liked it because I was able to help my family and have some free time too.
+When Christmas came, everything became more exciting and meaningful. As a Roman Catholic, we celebrate Christmas to remember when Jesus was born. It’s also a time to be with family, share love, give gifts, and be thankful for what we have. On December 24, our house was very busy. My parents were preparing for Noche Buena while also managing our store. I was given many tasks to help, like setting the table, cleaning, and organizing the food. It was tiring, but I did not complain because I knew my help was needed. By midnight, all the food was ready, and we finally sat together as a family to enjoy our Noche Buena. It was fun to eat, laugh, and take pictures together. That day made me feel thankful for having a complete family and being able to celebrate Christmas safely and happily..
+        </p>
+
+       
+
+        <h2>🎆 New Year Experience</h2>
+        <p>
+            New Year was also full of fun and noise. Even before midnight, our surroundings were already loud with fireworks, loud music, and videoke from our neighbors. We spent the day preparing our New Year’s foods or i would say or Media Noche, arranging the table, and making sure everything was ready for the celebration. My mom and I also arranged the fruits on the table and cooked some of the dishes because my dad and my older sibling were already drinking, so it was mainly me and my mom making sure everything was nice and ready for the New Year. Before twelve o’clock, we took family pictures in front of the table to remember the moment. When the New Year finally came, everyone was happy and full of energy. What made it even more special was that our family was complete, including my older siblings and their families. That day reminded me how lucky I am to have a loving family and to spend happy moments with them.
+        </p>
+
+      
+<script>
+function createSnow() {
+    const snowContainer = document.querySelector(".snow-container");
+    const snowflake = document.createElement("div");
+    snowflake.classList.add("snowflake");
+    snowflake.innerHTML = "❄";
+
+    snowflake.style.left = Math.random() * window.innerWidth + "px";
+    snowflake.style.fontSize = Math.random() * 10 + 10 + "px";
+    snowflake.style.animationDuration = Math.random() * 3 + 2 + "s";
+    snowflake.style.opacity = Math.random();
+
+    snowContainer.appendChild(snowflake);
+
+    setTimeout(() => {
+        snowflake.remove();
+    }, 5000);
+}
+
+setInterval(createSnow, 150);
+</script>
+</body>
+
+<div class="snow-container"></div>
+
+</html>

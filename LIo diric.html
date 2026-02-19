@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lio diric's Holiday Experience</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <script>
+window.addEventListener("load", function() {
+    const audio = document.getElementById("bg-music");
+    audio.play().catch(() => {
+        console.log("Autoplay blocked. User interaction required.");
+    });
+});
+</script>
+
+    <audio id="bg-music" autoplay loop>
+    <source src="Justin Bieber - Mistletoe.mp3" type="audio/mpeg">
+</audio>
+
+    <nav>
+        <a href="index.html" class="nav-btn">⬅ Back to Home</a>
+    </nav>
+
+    <section class="profile">
+        <h1>🎅 Alex</h1>
+
+        <section class="collage-section">
+    <h2>📸 Holiday Memories</h2>
+    <div class="collage">
+        <img src="images/Miro Christmas (1).jpg" alt="Photo 1">
+        <img src="images/Miro Christmas (2).jpg" alt="Photo 2">
+        <img src="images/Miro Christmas (3).jpg" alt="Photo 3">
+    
+    </div>
+</section>
+
+        <p>
+            This Christmas, I celebrated with my family. 
+            We decorated the tree, exchanged gifts, and enjoyed a warm dinner together.
+        </p>
+
+         <section class="collage-section">
+    <h2>📸 Holiday Memories</h2>
+    <div class="collage">
+        <img src="images/Miro New Year (1).jpg" alt="Photo 1">
+        <img src="images/Miro New Year (2).jpg" alt="Photo 2">
+        <img src="images/Miro New Year (3).jpg" alt="Photo 3">
+        <img src="images/Miro New Year (4).jpg" alt="Photo 4">
+    
+    </div>
+
+</section>
+    
+        <h2>🎆 New Year Experience</h2>
+        <p>
+            On New Year's Eve, we watched fireworks and made resolutions for 2026!
+        </p>
+
+
+<script>
+function createSnow() {
+    const snowContainer = document.querySelector(".snow-container");
+    const snowflake = document.createElement("div");
+    snowflake.classList.add("snowflake");
+    snowflake.innerHTML = "❄";
+
+    snowflake.style.left = Math.random() * window.innerWidth + "px";
+    snowflake.style.fontSize = Math.random() * 10 + 10 + "px";
+    snowflake.style.animationDuration = Math.random() * 3 + 2 + "s";
+    snowflake.style.opacity = Math.random();
+
+    snowContainer.appendChild(snowflake);
+
+    setTimeout(() => {
+        snowflake.remove();
+    }, 5000);
+}
+
+setInterval(createSnow, 150);
+</script>
+</body>
+
+<div class="snow-container"></div>
+
+</html>

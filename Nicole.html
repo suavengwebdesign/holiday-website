@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nicole's Holiday Experience</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <script>
+window.addEventListener("load", function() {
+    const audio = document.getElementById("bg-music");
+    audio.play().catch(() => {
+        console.log("Autoplay blocked. User interaction required.");
+    });
+});
+</script>
+
+    <audio id="bg-music" autoplay loop>
+    <source src="Justin Bieber - Mistletoe.mp3" type="audio/mpeg">
+</audio>
+
+    <nav>
+        <a href="index.html" class="nav-btn">⬅ Back to Home</a>
+    </nav>
+
+   <section class="collage-section">
+    <h2>📸 Holiday Memories</h2>
+    <div class="collage">
+        <img src="images/Nicole (1).jpg" alt="Photo 1">
+        <img src="images/Nicole (2).jpg" alt="Photo 2">
+        <img src="images/Nicole (3).jpg" alt="Photo 3">
+        <img src="images/Nicole (4).jpg" alt="Photo 4">
+    
+    </div>
+</section>
+        <p>
+           Christmas
+As an INC member who does not celebrate Christmas, what happened to me that day was that we went swimming—what we call a “barkada outing”. The people I was with were also my fellow INC brothers and sisters. It has become our tradition every “Christmas” to go swimming, not because we are celebrating, but because it is the only time we are all complete since it is a holiday.
+When I got home, it was already dark, but it was still noisy outside because it was Christmas. It was funny, but some people still gave us what they call “aginaldo,” even though they know we are Iglesia. Those who gave to me were my cousin, uncle, grandmother, and the child of the person who used to take care of me when I was young. They still showed that even if they know we are not Catholic, we should still share and give.
+
+        </p>
+
+
+        <h2>🎆 New Year Experience</h2>
+        <p>
+          New Year
+From way back, INC members have already had the practice of praying together before the year ends, and that’s how my New Year celebration began. After that, we started preparing the food for the New Year. It was fun because before, we followed almost everything the elders said about preparations. Now we did things differently—for example, we were supposed to complete 12 kinds of fruits, but this time we only had six because we wanted to see if it was really true. Another thing was what our father used to say when he was still alive: ‘Never prepare chicken on New Year because it will bring bad luck for the whole year.’ So since then, we never prepared chicken — but this time, we tried. We had grilled and fried chicken, both whole chickens.
+That night, we started taking pictures and even recreated old ones, and my third older sister gave us money — she gave all her siblings and even our parents. After that, we waited for the New Year until dawn, with singing everywhere. Around noon on New Year’s Day, my uncle and cousin arrived to bring their dishes and also to taste my mother’s best recipe, “hamunado”. It’s delicious — it’s always the first dish to run out during New Year at our house.
+        </p>
+
+      
+
+
+<script>
+function createSnow() {
+    const snowContainer = document.querySelector(".snow-container");
+    const snowflake = document.createElement("div");
+    snowflake.classList.add("snowflake");
+    snowflake.innerHTML = "❄";
+
+    snowflake.style.left = Math.random() * window.innerWidth + "px";
+    snowflake.style.fontSize = Math.random() * 10 + 10 + "px";
+    snowflake.style.animationDuration = Math.random() * 3 + 2 + "s";
+    snowflake.style.opacity = Math.random();
+
+    snowContainer.appendChild(snowflake);
+
+    setTimeout(() => {
+        snowflake.remove();
+    }, 5000);
+}
+
+setInterval(createSnow, 150);
+</script>
+
+</body>
+
+<div class="snow-container"></div>
+
+</html>

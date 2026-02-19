@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Holiday Celebration 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <script>
+window.addEventListener("load", function() {
+    const audio = document.getElementById("bg-music");
+    audio.play().catch(() => {
+        console.log("Autoplay blocked. User interaction required.");
+    });
+});
+</script>
+
+    <audio id="bg-music" autoplay loop>
+    <source src="Justin Bieber - Mistletoe.mp3" type="audio/mpeg">
+</audio>
+
+    <header>
+        <h1>🎄 Christmas & 🎉 New Year Memories</h1>
+        <p>Meet 4 friends sharing their holiday experiences!</p>
+    </header>
+
+    <nav>
+        <a href="Gian.html" class="nav-btn">🎅 Gian</a>
+        <a href="Kren.html" class="nav-btn">🎄 Kren</a>
+        <a href="Nicole.html" class="nav-btn">🎉 Nicole</a>
+        <a href="LIo diric.html" class="nav-btn">✨ Lio diric</a>
+    </nav>
+  
+    
+<script>
+function createSnow() {
+    const snowContainer = document.querySelector(".snow-container");
+    const snowflake = document.createElement("div");
+    snowflake.classList.add("snowflake");
+    snowflake.innerHTML = "❄";
+
+    snowflake.style.left = Math.random() * window.innerWidth + "px";
+    snowflake.style.fontSize = Math.random() * 10 + 10 + "px";
+    snowflake.style.animationDuration = Math.random() * 3 + 2 + "s";
+    snowflake.style.opacity = Math.random();
+
+    snowContainer.appendChild(snowflake);
+
+    setTimeout(() => {
+        snowflake.remove();
+    }, 5000);
+}
+
+setInterval(createSnow, 150);
+</script>
+</body>
+
+<div class="snow-container"></div>
+</html>

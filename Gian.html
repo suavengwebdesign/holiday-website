@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gian's Holiday Experience</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <script>
+window.addEventListener("load", function() {
+    const audio = document.getElementById("bg-music");
+    audio.play().catch(() => {
+        console.log("Autoplay blocked. User interaction required.");
+    });
+});
+</script>
+
+    <audio id="bg-music" autoplay loop>
+    <source src="Justin Bieber - Mistletoe.mp3" type="audio/mpeg">
+</audio>
+
+    <nav>
+        <a href="index.html" class="nav-btn">⬅ Back to Home</a>
+    </nav>
+
+    <section class="collage-section">
+    <h2>📸 Holiday Memories</h2>
+    <div class="collage">
+        <img src="images/gc.jpg" alt="Photo 1">
+        <img src="images/gc2.jpg" alt="Photo 2">
+        <img src="images/gc3.jpg" alt="Photo 3">
+        <img src="images/gc4.jpg" alt="Photo 4">
+    
+    </div>
+</section>
+
+        <p>
+           Christmas-
+I celebrated Christmas with my family as you can see in the photo. As how we always celebrate our Christmas, We all gathered in our house and joined together for the countdown and waited till it's time to celebrate. We used the christmas cartolina and put a hole in it that only our faces will be seen, and then we took natural photos and funny poses within those picture taking time. After that we ate together in the house with our own home samgyupsal. I enjoyed it being with my family and celebrating Jesus birth with is being whole ang happy together.
+        </p>
+
+        <section class="collage-section">
+    <h2>📸 Holiday Memories</h2>
+    <div class="collage">
+        <img src="images/gn4.jpg" alt="Photo 1">
+        <img src="images/gn3.jpg" alt="Photo 2">
+        <img src="images/gn2.jpg" alt="Photo 3">
+        <img src="images/gn1.jpg" alt="Photo 4">
+    </div>
+</section>
+
+
+
+
+        <h2>🎆 New Year Experience</h2>
+        <p>
+           The Celebration of our New year is something I will remember always, because of how happy we are always with all of us family being together. My family and I decided that in all of our new years we will always have an exchange gift for each other and because of that I received a shirt from my tita.
+we also took a lot of pictures and played together that day. I am so happy to be able to enjoy my new year with my famil
+        </p>
+
+  
+        
+<script>
+function createSnow() {
+    const snowContainer = document.querySelector(".snow-container");
+    const snowflake = document.createElement("div");
+    snowflake.classList.add("snowflake");
+    snowflake.innerHTML = "❄";
+
+    snowflake.style.left = Math.random() * window.innerWidth + "px";
+    snowflake.style.fontSize = Math.random() * 10 + 10 + "px";
+    snowflake.style.animationDuration = Math.random() * 3 + 2 + "s";
+    snowflake.style.opacity = Math.random();
+
+    snowContainer.appendChild(snowflake);
+
+    setTimeout(() => {
+        snowflake.remove();
+    }, 5000);
+}
+
+setInterval(createSnow, 150);
+</script>
+
+</body>
+
+<div class="snow-container"></div>
+
+</html>
